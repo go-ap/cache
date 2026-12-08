@@ -3,7 +3,7 @@ module github.com/go-ap/cache
 go 1.26.0
 
 require (
-	github.com/go-ap/activitypub v0.0.0-20261202082010-c4e0f9f03319
+	github.com/go-ap/activitypub v0.0.0-20261208120748-eeb6bbf20b75
 	github.com/google/go-cmp v0.7.0
 	github.com/hashicorp/golang-lru v1.0.2
 )
